@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-04T14:00:22.546128Z",
+ "datum": "2026-12-08T16:11:19.767811Z",
  "erster_lauf": false,
  "firmen": [
   {
@@ -33,7 +33,7 @@
    "ergebnis": "ok",
    "anzahl": 4,
    "eingebettet": "ohso-nutrition-gmbh.jobs.personio.de",
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "personio-xml"
   },
   {
@@ -42,7 +42,7 @@
    "url": "https://djoon.de",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -77,7 +77,7 @@
    "typ": "personio",
    "url": "https://lebenskraftpur.jobs.personio.com/",
    "ergebnis": "ok",
-   "anzahl": 40,
+   "anzahl": 36,
    "quelle": "personio-html"
   },
   {
@@ -85,7 +85,7 @@
    "typ": "personio",
    "url": "https://her1.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 1,
+   "anzahl": 2,
    "quelle": "personio-xml"
   },
   {
@@ -94,7 +94,7 @@
    "url": "https://hormonella.co/pages/karriere",
    "ergebnis": "html_links",
    "anzahl": 30,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -120,7 +120,7 @@
    "typ": "personio",
    "url": "https://junglueck.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 10,
+   "anzahl": 9,
    "quelle": "personio-xml"
   },
   {
@@ -128,7 +128,7 @@
    "typ": "personio",
    "url": "https://the-plantly-butchers.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 6,
+   "anzahl": 7,
    "quelle": "personio-xml"
   },
   {
@@ -136,8 +136,8 @@
    "typ": "html",
    "url": "https://www.bauck.de/ueber-uns/karriere/stellenanzeigen/",
    "ergebnis": "html_links",
-   "anzahl": 11,
-   "seite_geaendert": false,
+   "anzahl": 12,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -147,7 +147,7 @@
    "ergebnis": "ok",
    "anzahl": 4,
    "eingebettet": "younikat-gmbh.jobs.personio.de",
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "personio-html"
   },
   {
@@ -156,7 +156,7 @@
    "url": "https://linisbites.com/blogs/jobs",
    "ergebnis": "html_links",
    "anzahl": 10,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -191,7 +191,7 @@
    "url": "https://coconilla.de/blogs/jobs",
    "ergebnis": "html_links",
    "anzahl": 3,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -246,7 +246,7 @@
    "url": "https://career.biogena.com/Jobs/All",
    "ergebnis": "html_links",
    "anzahl": 25,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -264,8 +264,8 @@
    "typ": "html",
    "url": "https://aspriva.com/pages/jobs",
    "ergebnis": "html_links",
-   "anzahl": 3,
-   "seite_geaendert": false,
+   "anzahl": 5,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -283,7 +283,7 @@
    "typ": "personio",
    "url": "https://ahead-gmbh.jobs.personio.com",
    "ergebnis": "ok",
-   "anzahl": 15,
+   "anzahl": 14,
    "quelle": "personio-xml"
   },
   {
@@ -291,7 +291,7 @@
    "typ": "personio",
    "url": "https://yfoodlabs.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 13,
+   "anzahl": 15,
    "quelle": "personio-xml"
   },
   {
@@ -307,7 +307,7 @@
    "typ": "html",
    "url": "https://livefresh.de/pages/karriere",
    "ergebnis": "html_links",
-   "anzahl": 27,
+   "anzahl": 26,
    "seite_geaendert": true,
    "quelle": "html"
   },
@@ -325,8 +325,8 @@
    "typ": "html",
    "url": "https://www.loewenanteil.com/pages/karriere",
    "ergebnis": "html_links",
-   "anzahl": 2,
-   "seite_geaendert": false,
+   "anzahl": 3,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -371,7 +371,7 @@
    "url": "https://stellenangebote-rapunzel.career.softgarden.de/",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -386,7 +386,7 @@
    "typ": "html",
    "url": "https://bewerbung.taifun-tofu.de",
    "ergebnis": "html_links",
-   "anzahl": 15,
+   "anzahl": 16,
    "seite_geaendert": true,
    "quelle": "html"
   },
@@ -404,7 +404,7 @@
    "url": "https://true-fruits.com/kontakt-zu-uns/jobs/",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -431,7 +431,7 @@
    "url": "https://www.baelanse.com/pages/werde-teil-von-baelanse-jobs",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -440,7 +440,7 @@
    "url": "https://proveg.org/careers/",
    "ergebnis": "html_links",
    "anzahl": 16,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
