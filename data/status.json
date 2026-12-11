@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-08T16:11:19.767811Z",
+ "datum": "2026-12-11T21:40:06.772145Z",
  "erster_lauf": false,
  "firmen": [
   {
@@ -15,7 +15,7 @@
    "typ": "personio",
    "url": "https://bears-with-benefits.jobs.personio.de",
    "ergebnis": "ok",
-   "anzahl": 8,
+   "anzahl": 9,
    "quelle": "personio-xml"
   },
   {
@@ -31,9 +31,9 @@
    "typ": "html",
    "url": "https://hellotaste.de/pages/jobs",
    "ergebnis": "ok",
-   "anzahl": 4,
+   "anzahl": 5,
    "eingebettet": "ohso-nutrition-gmbh.jobs.personio.de",
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "personio-xml"
   },
   {
@@ -50,8 +50,8 @@
    "typ": "html",
    "url": "https://join.com/companies/ogaenics",
    "ergebnis": "html_links",
-   "anzahl": 8,
-   "seite_geaendert": false,
+   "anzahl": 7,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://vitabay.career.softgarden.de/",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -94,7 +94,7 @@
    "url": "https://hormonella.co/pages/karriere",
    "ergebnis": "html_links",
    "anzahl": 30,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.everdrop.de/about-us/jobs",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -128,7 +128,7 @@
    "typ": "personio",
    "url": "https://the-plantly-butchers.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 7,
+   "anzahl": 6,
    "quelle": "personio-xml"
   },
   {
@@ -137,7 +137,7 @@
    "url": "https://www.bauck.de/ueber-uns/karriere/stellenanzeigen/",
    "ergebnis": "html_links",
    "anzahl": 12,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -147,7 +147,7 @@
    "ergebnis": "ok",
    "anzahl": 4,
    "eingebettet": "younikat-gmbh.jobs.personio.de",
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "personio-html"
   },
   {
@@ -165,7 +165,7 @@
    "url": "https://www.completeorganics.de/pages/karriere",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -191,7 +191,7 @@
    "url": "https://coconilla.de/blogs/jobs",
    "ergebnis": "html_links",
    "anzahl": 3,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -210,7 +210,7 @@
    "ergebnis": "ok",
    "anzahl": 9,
    "eingebettet": "every.jobs.personio.com",
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "personio-xml"
   },
   {
@@ -228,7 +228,7 @@
    "url": "https://de.happymammoth.com/pages/job",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -246,7 +246,7 @@
    "url": "https://career.biogena.com/Jobs/All",
    "ergebnis": "html_links",
    "anzahl": 25,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -254,9 +254,9 @@
    "typ": "html",
    "url": "https://mybacs.com/pages/karriere",
    "ergebnis": "ok",
-   "anzahl": 7,
+   "anzahl": 6,
    "eingebettet": "mybacs-vertriebs-gmbh.jobs.personio.de",
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "personio-xml"
   },
   {
@@ -265,7 +265,7 @@
    "url": "https://aspriva.com/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -273,7 +273,7 @@
    "typ": "html",
    "url": "https://karriere.metaflow.de/offene-stellen",
    "ergebnis": "ok",
-   "anzahl": 6,
+   "anzahl": 5,
    "eingebettet": "omos-media.jobs.personio.de",
    "seite_geaendert": false,
    "quelle": "personio-html"
@@ -283,7 +283,7 @@
    "typ": "personio",
    "url": "https://ahead-gmbh.jobs.personio.com",
    "ergebnis": "ok",
-   "anzahl": 14,
+   "anzahl": 13,
    "quelle": "personio-xml"
   },
   {
@@ -291,7 +291,7 @@
    "typ": "personio",
    "url": "https://yfoodlabs.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 15,
+   "anzahl": 14,
    "quelle": "personio-xml"
   },
   {
@@ -326,7 +326,7 @@
    "url": "https://www.loewenanteil.com/pages/karriere",
    "ergebnis": "html_links",
    "anzahl": 3,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -350,8 +350,8 @@
    "firma": "Nomoo",
    "typ": "html",
    "url": "https://nomoo.de/pages/karriere",
-   "ergebnis": "keine_offenen_stellen",
-   "anzahl": 0,
+   "ergebnis": "ok",
+   "anzahl": 1,
    "eingebettet": "nomoo.jobs.personio.de",
    "seite_geaendert": false,
    "quelle": "personio-xml"
@@ -371,7 +371,7 @@
    "url": "https://stellenangebote-rapunzel.career.softgarden.de/",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -386,7 +386,7 @@
    "typ": "html",
    "url": "https://bewerbung.taifun-tofu.de",
    "ergebnis": "html_links",
-   "anzahl": 16,
+   "anzahl": 17,
    "seite_geaendert": true,
    "quelle": "html"
   },
@@ -395,7 +395,7 @@
    "typ": "personio",
    "url": "https://the-nu-company-gmbh.jobs.personio.de",
    "ergebnis": "ok",
-   "anzahl": 17,
+   "anzahl": 21,
    "quelle": "personio-xml"
   },
   {
@@ -404,7 +404,7 @@
    "url": "https://true-fruits.com/kontakt-zu-uns/jobs/",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -440,7 +440,7 @@
    "url": "https://proveg.org/careers/",
    "ergebnis": "html_links",
    "anzahl": 16,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -448,8 +448,8 @@
    "typ": "html",
    "url": "https://barnhouse.de/pages/jobs",
    "ergebnis": "html_links",
-   "anzahl": 9,
-   "seite_geaendert": false,
+   "anzahl": 10,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
