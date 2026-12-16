@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-11T21:40:06.772145Z",
+ "datum": "2026-12-16T00:54:42.031931Z",
  "erster_lauf": false,
  "firmen": [
   {
@@ -7,7 +7,7 @@
    "typ": "personio",
    "url": "https://3bears-foods-gmbh.jobs.personio.de",
    "ergebnis": "ok",
-   "anzahl": 3,
+   "anzahl": 2,
    "quelle": "personio-html"
   },
   {
@@ -51,7 +51,7 @@
    "url": "https://join.com/companies/ogaenics",
    "ergebnis": "html_links",
    "anzahl": 7,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -69,7 +69,7 @@
    "url": "https://vitabay.career.softgarden.de/",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -94,7 +94,7 @@
    "url": "https://hormonella.co/pages/karriere",
    "ergebnis": "html_links",
    "anzahl": 30,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.everdrop.de/about-us/jobs",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -136,8 +136,8 @@
    "typ": "html",
    "url": "https://www.bauck.de/ueber-uns/karriere/stellenanzeigen/",
    "ergebnis": "html_links",
-   "anzahl": 12,
-   "seite_geaendert": false,
+   "anzahl": 11,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -208,9 +208,9 @@
    "typ": "html",
    "url": "https://every-foods.com/careers",
    "ergebnis": "ok",
-   "anzahl": 9,
+   "anzahl": 8,
    "eingebettet": "every.jobs.personio.com",
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "personio-xml"
   },
   {
@@ -228,7 +228,7 @@
    "url": "https://de.happymammoth.com/pages/job",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -246,7 +246,7 @@
    "url": "https://career.biogena.com/Jobs/All",
    "ergebnis": "html_links",
    "anzahl": 25,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -256,7 +256,7 @@
    "ergebnis": "ok",
    "anzahl": 6,
    "eingebettet": "mybacs-vertriebs-gmbh.jobs.personio.de",
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "personio-xml"
   },
   {
@@ -283,7 +283,7 @@
    "typ": "personio",
    "url": "https://ahead-gmbh.jobs.personio.com",
    "ergebnis": "ok",
-   "anzahl": 13,
+   "anzahl": 12,
    "quelle": "personio-xml"
   },
   {
@@ -291,7 +291,7 @@
    "typ": "personio",
    "url": "https://yfoodlabs.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 14,
+   "anzahl": 15,
    "quelle": "personio-xml"
   },
   {
@@ -299,7 +299,7 @@
    "typ": "personio",
    "url": "https://holy.jobs.personio.de",
    "ergebnis": "ok",
-   "anzahl": 10,
+   "anzahl": 12,
    "quelle": "personio-xml"
   },
   {
@@ -317,7 +317,7 @@
    "url": "https://thefrankjuice.com/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -343,7 +343,7 @@
    "typ": "personio",
    "url": "https://wholey.jobs.personio.com",
    "ergebnis": "ok",
-   "anzahl": 4,
+   "anzahl": 3,
    "quelle": "personio-html"
   },
   {
@@ -395,7 +395,7 @@
    "typ": "personio",
    "url": "https://the-nu-company-gmbh.jobs.personio.de",
    "ergebnis": "ok",
-   "anzahl": 21,
+   "anzahl": 19,
    "quelle": "personio-xml"
   },
   {
@@ -431,7 +431,7 @@
    "url": "https://www.baelanse.com/pages/werde-teil-von-baelanse-jobs",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -440,7 +440,7 @@
    "url": "https://proveg.org/careers/",
    "ergebnis": "html_links",
    "anzahl": 16,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -449,7 +449,7 @@
    "url": "https://barnhouse.de/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 10,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -466,7 +466,7 @@
    "url": "https://www.vegavero.de/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   }
  ]
