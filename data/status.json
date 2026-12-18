@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-16T00:54:42.031931Z",
+ "datum": "2026-12-18T10:56:12.398457Z",
  "erster_lauf": false,
  "firmen": [
   {
@@ -30,11 +30,8 @@
    "firma": "Hellotaste",
    "typ": "html",
    "url": "https://hellotaste.de/pages/jobs",
-   "ergebnis": "ok",
-   "anzahl": 5,
-   "eingebettet": "ohso-nutrition-gmbh.jobs.personio.de",
-   "seite_geaendert": true,
-   "quelle": "personio-xml"
+   "ergebnis": "fehler: ConnectionError HTTPSConnectionPool(host='hellotaste.de', port=443): Max retries exceeded with u",
+   "anzahl": 0
   },
   {
    "firma": "Djoon",
@@ -120,7 +117,7 @@
    "typ": "personio",
    "url": "https://junglueck.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 9,
+   "anzahl": 7,
    "quelle": "personio-xml"
   },
   {
@@ -128,7 +125,7 @@
    "typ": "personio",
    "url": "https://the-plantly-butchers.jobs.personio.de/",
    "ergebnis": "ok",
-   "anzahl": 6,
+   "anzahl": 7,
    "quelle": "personio-xml"
   },
   {
@@ -136,7 +133,7 @@
    "typ": "html",
    "url": "https://www.bauck.de/ueber-uns/karriere/stellenanzeigen/",
    "ergebnis": "html_links",
-   "anzahl": 11,
+   "anzahl": 10,
    "seite_geaendert": true,
    "quelle": "html"
   },
@@ -147,7 +144,7 @@
    "ergebnis": "ok",
    "anzahl": 4,
    "eingebettet": "younikat-gmbh.jobs.personio.de",
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "personio-html"
   },
   {
@@ -156,7 +153,7 @@
    "url": "https://linisbites.com/blogs/jobs",
    "ergebnis": "html_links",
    "anzahl": 10,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -199,8 +196,8 @@
    "typ": "html",
    "url": "https://www.elorigenfood.de/pages/stellenangebote",
    "ergebnis": "html_links",
-   "anzahl": 8,
-   "seite_geaendert": false,
+   "anzahl": 6,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -228,7 +225,7 @@
    "url": "https://de.happymammoth.com/pages/job",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -244,19 +241,17 @@
    "firma": "Biogena",
    "typ": "html",
    "url": "https://career.biogena.com/Jobs/All",
-   "ergebnis": "html_links",
-   "anzahl": 25,
-   "seite_geaendert": false,
-   "quelle": "html"
+   "ergebnis": "fehler: HTTPError 403 Client Error: Forbidden for url: https://career.biogena.com/Jobs/All",
+   "anzahl": 0
   },
   {
    "firma": "Mybacs",
    "typ": "html",
    "url": "https://mybacs.com/pages/karriere",
    "ergebnis": "ok",
-   "anzahl": 6,
+   "anzahl": 7,
    "eingebettet": "mybacs-vertriebs-gmbh.jobs.personio.de",
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "personio-xml"
   },
   {
@@ -283,7 +278,7 @@
    "typ": "personio",
    "url": "https://ahead-gmbh.jobs.personio.com",
    "ergebnis": "ok",
-   "anzahl": 12,
+   "anzahl": 11,
    "quelle": "personio-xml"
   },
   {
@@ -299,7 +294,7 @@
    "typ": "personio",
    "url": "https://holy.jobs.personio.de",
    "ergebnis": "ok",
-   "anzahl": 12,
+   "anzahl": 14,
    "quelle": "personio-xml"
   },
   {
@@ -317,7 +312,7 @@
    "url": "https://thefrankjuice.com/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -335,7 +330,7 @@
    "url": "https://www.vlyfoods.com/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 3,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -371,7 +366,7 @@
    "url": "https://stellenangebote-rapunzel.career.softgarden.de/",
    "ergebnis": "html_links",
    "anzahl": 6,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -387,7 +382,7 @@
    "url": "https://bewerbung.taifun-tofu.de",
    "ergebnis": "html_links",
    "anzahl": 17,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -404,7 +399,7 @@
    "url": "https://true-fruits.com/kontakt-zu-uns/jobs/",
    "ergebnis": "html_links",
    "anzahl": 5,
-   "seite_geaendert": false,
+   "seite_geaendert": true,
    "quelle": "html"
   },
   {
@@ -440,7 +435,7 @@
    "url": "https://proveg.org/careers/",
    "ergebnis": "html_links",
    "anzahl": 16,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   },
   {
@@ -466,7 +461,7 @@
    "url": "https://www.vegavero.de/pages/jobs",
    "ergebnis": "html_links",
    "anzahl": 1,
-   "seite_geaendert": true,
+   "seite_geaendert": false,
    "quelle": "html"
   }
  ]
